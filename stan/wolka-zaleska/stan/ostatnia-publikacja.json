@@ -1,0 +1,17 @@
+{
+    "data": "2026-12-28",
+    "md5_xml": "9c468363752a837c5f21eecb5cc5695c",
+    "zasobow": 2,
+    "domy": {
+        "15A": {
+            "status": "Dostępny",
+            "cena": 849999,
+            "cena_od": "2026-12-09"
+        },
+        "15B": {
+            "status": "Dostępny",
+            "cena": 1230000,
+            "cena_od": "2026-06-08"
+        }
+    }
+}

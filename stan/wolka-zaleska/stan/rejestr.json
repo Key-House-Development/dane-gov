@@ -1,13 +1,23 @@
 [
-  {
-    "data": "2026-12-09",
-    "extIdent": "keyhouse_wolka_zaleska_20260608",
-    "url": "https://key-house-development.github.io/dane-gov/ceny-ofertowe-mieszkan-dewelopera-keyhouse-wolka-zaleska.csv",
-    "plik": "ceny-ofertowe-mieszkan-dewelopera-keyhouse-wolka-zaleska.csv",
-    "md5_csv": "3bdd1cc236d3e5e79ac2b44ee7d78423",
-    "sha256_csv": "82e827e4d8905ea5834805edb0d2ecb769f60d497c1d2b64f216646ac1247373",
-    "domow": null,
-    "opublikowano": null,
-    "zasiane": "2026-12-28"
-  }
+    {
+        "data": "2026-12-09",
+        "extIdent": "keyhouse_wolka_zaleska_20260608",
+        "url": "https://key-house-development.github.io/dane-gov/ceny-ofertowe-mieszkan-dewelopera-keyhouse-wolka-zaleska.csv",
+        "plik": "ceny-ofertowe-mieszkan-dewelopera-keyhouse-wolka-zaleska.csv",
+        "md5_csv": "3bdd1cc236d3e5e79ac2b44ee7d78423",
+        "sha256_csv": "82e827e4d8905ea5834805edb0d2ecb769f60d497c1d2b64f216646ac1247373",
+        "domow": null,
+        "opublikowano": null,
+        "zasiane": "2026-12-28"
+    },
+    {
+        "data": "2026-12-28",
+        "extIdent": "keyhouse_wolka_zaleska_20261228",
+        "url": "https://key-house-development.github.io/dane-gov/csv/wolka-zaleska/ceny-ofertowe-mieszkan-key-house-wolka-zaleska-2026-12-28.csv",
+        "plik": "ceny-ofertowe-mieszkan-key-house-wolka-zaleska-2026-12-28.csv",
+        "md5_csv": "8ea8fa1d2727ef22fb02833f3d993d25",
+        "sha256_csv": "1900870fb2fbc1b8fae14d8f25eecb1496b03e1417b0e77a38288dbcce9c3d98",
+        "domow": 2,
+        "opublikowano": "2026-12-28T16:16:44+01:00"
+    }
 ]
