@@ -1,13 +1,23 @@
 [
-  {
-    "data": "2026-09-22",
-    "extIdent": "keyhouse_mszczonow_20260507",
-    "url": "https://key-house-development.github.io/dane-gov/ceny-ofertowe-mieszkan-dewelopera-keyhouse-mszczonow.csv",
-    "plik": "ceny-ofertowe-mieszkan-dewelopera-keyhouse-mszczonow.csv",
-    "md5_csv": "1a71dc0126dde07dae75557977b96853",
-    "sha256_csv": "e356217fc3c6d8dd760dbf5d783c8ef26251875313481eea73d923d397fb274a",
-    "domow": null,
-    "opublikowano": null,
-    "zasiane": "2026-12-28"
-  }
+    {
+        "data": "2026-09-22",
+        "extIdent": "keyhouse_mszczonow_20260507",
+        "url": "https://key-house-development.github.io/dane-gov/ceny-ofertowe-mieszkan-dewelopera-keyhouse-mszczonow.csv",
+        "plik": "ceny-ofertowe-mieszkan-dewelopera-keyhouse-mszczonow.csv",
+        "md5_csv": "1a71dc0126dde07dae75557977b96853",
+        "sha256_csv": "e356217fc3c6d8dd760dbf5d783c8ef26251875313481eea73d923d397fb274a",
+        "domow": null,
+        "opublikowano": null,
+        "zasiane": "2026-12-28"
+    },
+    {
+        "data": "2026-12-28",
+        "extIdent": "keyhouse_mszczonow_20261228",
+        "url": "https://key-house-development.github.io/dane-gov/csv/lumina/ceny-ofertowe-mieszkan-key-house-mszczonow-2026-12-28.csv",
+        "plik": "ceny-ofertowe-mieszkan-key-house-mszczonow-2026-12-28.csv",
+        "md5_csv": "5799abd1acab327a9bdc015b2d5315cf",
+        "sha256_csv": "eefc963c276c5200afe22958fa15d03ef9d095602de4458f2269438a65aa7d1d",
+        "domow": 28,
+        "opublikowano": "2026-12-28T16:24:34+01:00"
+    }
 ]

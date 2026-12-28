@@ -1,0 +1,147 @@
+{
+    "data": "2026-12-28",
+    "md5_xml": "604733b30e7ceff32e94a656e2fff27f",
+    "zasobow": 2,
+    "domy": {
+        "1A": {
+            "status": "Dostępny",
+            "cena": 505000,
+            "cena_od": "2026-11-20"
+        },
+        "1B": {
+            "status": "Dostępny",
+            "cena": 475000,
+            "cena_od": "2026-11-20"
+        },
+        "2A": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "2B": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "3A": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "3B": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "4A": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "4B": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "5A": {
+            "status": "Rezerwacja",
+            "cena": 360000,
+            "cena_od": "2026-11-20"
+        },
+        "5B": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "6A": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "6B": {
+            "status": "Dostępny",
+            "cena": 415000,
+            "cena_od": "2026-11-20"
+        },
+        "7A": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "7B": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "8A": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "8B": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "9A": {
+            "status": "Dostępny",
+            "cena": 525000,
+            "cena_od": "2026-11-20"
+        },
+        "9B": {
+            "status": "Rezerwacja",
+            "cena": 445000,
+            "cena_od": "2026-11-20"
+        },
+        "10A": {
+            "status": "Dostępny",
+            "cena": 505000,
+            "cena_od": "2026-11-20"
+        },
+        "10B": {
+            "status": "Dostępny",
+            "cena": 475000,
+            "cena_od": "2026-11-20"
+        },
+        "11A": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "11B": {
+            "status": "Dostępny",
+            "cena": 415000,
+            "cena_od": "2026-11-20"
+        },
+        "12A": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "12B": {
+            "status": "Dostępny",
+            "cena": 415000,
+            "cena_od": "2026-11-20"
+        },
+        "13A": {
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
+        },
+        "13B": {
+            "status": "Dostępny",
+            "cena": 425000,
+            "cena_od": "2026-11-20"
+        },
+        "14A": {
+            "status": "Dostępny",
+            "cena": 535000,
+            "cena_od": "2026-11-20"
+        },
+        "14B": {
+            "status": "Rezerwacja",
+            "cena": 455000,
+            "cena_od": "2026-11-20"
+        }
+    }
+}
