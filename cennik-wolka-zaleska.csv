@@ -1,0 +1,5 @@
+# Cennik Ku Słońcu, Wólka Załęska. Zmiana ceny = NOWY wiersz na końcu (starych nie kasuj). Status: Dostępny, Rezerwacja albo Sprzedany.
+# Cena całkowita brutto w złotych, data w formacie DD.MM.RRRR = od kiedy cena obowiązuje.
+lokal;status;powierzchnia;cena;od
+15A;Dostępny;124,32;849999;09.12.2026
+15B;Dostępny;124,32;1230000;08.06.2026

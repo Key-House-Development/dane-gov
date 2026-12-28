@@ -1,0 +1,138 @@
+{
+    "_opis": "Automat cen Ku Słońcu, Wólka Załęska: GitHub Actions + GitHub Pages. Sciezki wzgledne od automat/config/wolka-zaleska: ../../../ = katalog glowny repozytorium.",
+    "wersja_automatu": "1.3.0",
+    "srodowisko": "produkcja",
+    "strefa_czasowa": "Europe/Warsaw",
+    "podmiot": {
+        "A1_firma": "KEY HOUSE WÓLKA ZAŁĘSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+        "A2_nip": "5253089091",
+        "krs": "0001239461",
+        "regon": "544664894"
+    },
+    "siedziba": {
+        "B1_wojewodztwo": "mazowieckie",
+        "B2_powiat": "Warszawa",
+        "B3_gmina": "Warszawa",
+        "B4_miejscowosc": "Warszawa",
+        "B5_ulica": "ul. Emilii Plater",
+        "B6_numer_nieruchomosci": "36",
+        "B7_numer_lokalu": "35",
+        "B8_kod_pocztowy": "00-113"
+    },
+    "biuro_sprzedazy": {
+        "C1_wojewodztwo": "mazowieckie",
+        "C2_powiat": "Warszawa",
+        "C3_gmina": "Warszawa",
+        "C4_miejscowosc": "Warszawa",
+        "C5_ulica": "ul. Cyprysowa",
+        "C6_numer_nieruchomosci": "23B",
+        "C7_numer_lokalu": "X",
+        "C8_kod_pocztowy": "02-265",
+        "C9_dodatkowe_lokalizacje": "X",
+        "C10_sposob_kontaktu": "telefonicznie: +48 784 688 232, e-mail: biuro@keyhouse.pl"
+    },
+    "inwestycja": {
+        "nazwa": "Ku Słońcu, Wólka Załęska",
+        "D1_wojewodztwo": "mazowieckie",
+        "D2_powiat": "piaseczyński",
+        "D3_gmina": "Góra Kalwaria",
+        "D4_miejscowosc": "Wólka Załęska",
+        "D5_ulica": "ul. Róży Wiatrów",
+        "D6_numer_nieruchomosci": "15",
+        "D7_kod_pocztowy": "05-532",
+        "D8_dlugosc_geograficzna": "21.193933",
+        "D9_szerokosc_geograficzna": "52.009202",
+        "punkt_kontrolny_wsp": [
+            52.009202,
+            21.193933
+        ],
+        "promien_kontrolny_km": 2
+    },
+    "oferta": {
+        "rodzaj_nieruchomosci": "lokal mieszkalny",
+        "godzina_obowiazywania": "00:00:00",
+        "oczekiwana_liczba_domow": 2,
+        "zakres_powierzchni_m2": [
+            80,
+            200
+        ],
+        "zakres_ceny_zl": [
+            500000,
+            2500000
+        ],
+        "statusy": {
+            "Dostępny": "raportuj",
+            "Rezerwacja": "raportuj",
+            "Sprzedany": "x"
+        }
+    },
+    "zrodlo": {
+        "typ": "cennik",
+        "plik": "../../../cennik-wolka-zaleska.csv"
+    },
+    "webflow": {
+        "api": "",
+        "pola_domy": {
+            "kod": "kod",
+            "numer": "numer",
+            "budynek": "budynek",
+            "status": "status",
+            "powierzchnia": "powierzchnia",
+            "cena_pomocnicza": "cena-pomocnicza"
+        },
+        "pola_historia": {
+            "dom": "dom",
+            "cena": "cena",
+            "data": "data"
+        },
+        "proby": 1,
+        "przerwa_s": 0,
+        "timeout_s": 20
+    },
+    "publikacja": {
+        "baza_url": "https://key-house-development.github.io/dane-gov",
+        "plik_xml": "keyhouse-wolka-zaleska.xml",
+        "katalog_csv": "csv/wolka-zaleska",
+        "prefiks_csv": "ceny-ofertowe-mieszkan-key-house-wolka-zaleska",
+        "dataset_extident_prefiks": "keyhouse_wolka_zaleska_",
+        "dataset_extident_lata": {
+            "2026": "keyhouse_wolka_zaleska_dataset"
+        },
+        "resource_extident_prefiks": "keyhouse_wolka_zaleska_",
+        "dataset_url": "https://www.keyhouse.pl/aktualne-inwestycje/ku-sloncu",
+        "firma_krotko": "Key House Wólka Załęska Sp. z o.o.",
+        "tag": "Deweloper",
+        "kategoria": "ECON",
+        "maks_zasobow_ostrzezenie": 900,
+        "kontrola_http": false,
+        "adres_kontroli": "",
+        "plik_status": "status-wolka-zaleska.json"
+    },
+    "xsd": {
+        "url": "https://dane.gov.pl/static/xml/otwarte_dane_latest.xsd",
+        "przestrzen_nazw": "urn:otwarte-dane:harvester:1.13"
+    },
+    "sciezki": {
+        "dane": "../../../stan/wolka-zaleska",
+        "www": "../../..",
+        "sekrety": "../sekrety.php"
+    },
+    "powiadomienia": {
+        "odbiorca": "robert.fedorowski@keyhouse.pl",
+        "nadawca": "admin@ceny-wolka.keyhouse.pl",
+        "metoda": "plik",
+        "prefiks_tematu": "[WOLKA ceny]",
+        "prefiks_tematu_test": "[WOLKA ceny TEST]"
+    },
+    "backup": {
+        "cel": "katalog",
+        "katalog": "../../../stan/wolka-zaleska/kopie",
+        "s3": {
+            "endpoint": "",
+            "region": "",
+            "koszyk": "",
+            "prefiks": ""
+        },
+        "format": "auto"
+    }
+}

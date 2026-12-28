@@ -1,0 +1,153 @@
+{
+    "_opis": "Automat cen Lumina Mszczonów: GitHub Actions + GitHub Pages. Sciezki wzgledne od automat/config/lumina: ../../../ = katalog glowny repozytorium.",
+    "wersja_automatu": "1.3.0",
+    "srodowisko": "produkcja",
+    "strefa_czasowa": "Europe/Warsaw",
+    "podmiot": {
+        "A1_firma": "KEY HOUSE MSZCZONÓW SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+        "A2_nip": "5223360040",
+        "krs": "0001216884",
+        "regon": "543746377"
+    },
+    "siedziba": {
+        "B1_wojewodztwo": "mazowieckie",
+        "B2_powiat": "Warszawa",
+        "B3_gmina": "Warszawa",
+        "B4_miejscowosc": "Warszawa",
+        "B5_ulica": "ul. Cyprysowa",
+        "B6_numer_nieruchomosci": "23B",
+        "B7_numer_lokalu": "X",
+        "B8_kod_pocztowy": "02-265"
+    },
+    "biuro_sprzedazy": {
+        "C1_wojewodztwo": "mazowieckie",
+        "C2_powiat": "Warszawa",
+        "C3_gmina": "Warszawa",
+        "C4_miejscowosc": "Warszawa",
+        "C5_ulica": "ul. Cyprysowa",
+        "C6_numer_nieruchomosci": "23B",
+        "C7_numer_lokalu": "X",
+        "C8_kod_pocztowy": "02-265",
+        "C9_dodatkowe_lokalizacje": "X",
+        "C10_sposob_kontaktu": "telefonicznie: +48 784 688 232, e-mail: biuro@keyhouse.pl"
+    },
+    "inwestycja": {
+        "nazwa": "Lumina Mszczonów",
+        "D1_wojewodztwo": "mazowieckie",
+        "D2_powiat": "żyrardowski",
+        "D3_gmina": "Mszczonów",
+        "D4_miejscowosc": "Mszczonów",
+        "D5_ulica": "ul. Ługowa",
+        "D6_numer_nieruchomosci": "dz. ew. nr 1594",
+        "D7_kod_pocztowy": "96-320",
+        "D8_dlugosc_geograficzna": "20.532004",
+        "D9_szerokosc_geograficzna": "51.969339",
+        "punkt_kontrolny_wsp": [
+            51.968914,
+            20.532221
+        ],
+        "promien_kontrolny_km": 2
+    },
+    "oferta": {
+        "rodzaj_nieruchomosci": "lokal mieszkalny",
+        "godzina_obowiazywania": "00:00:00",
+        "oczekiwana_liczba_domow": 28,
+        "zakres_powierzchni_m2": [
+            30,
+            60
+        ],
+        "zakres_ceny_zl": [
+            250000,
+            900000
+        ],
+        "statusy": {
+            "Dostępny": "raportuj",
+            "Rezerwacja": "raportuj",
+            "Sprzedany": "x",
+            "Etap II Sprzedaży": "blokuj"
+        },
+        "miejsce_postojowe": {
+            "rodzaj": "miejsce postojowe naziemne",
+            "prefiks": "MP ",
+            "cena": 15000,
+            "od": "2026-03-11"
+        }
+    },
+    "zrodlo": {
+        "typ": "webflow-tekst"
+    },
+    "webflow": {
+        "api": "https://api.webflow.com/v2",
+        "kolekcja_lokale": "6964fa22f1671c119c5c2dca",
+        "pola_lokale": {
+            "numer": "numer-lokalu",
+            "status": "dostepnosc",
+            "powierzchnia": "powierzchnia-lokalu",
+            "cena": "cena-lokalu-brutto",
+            "historia": "historia-zmian-cen-2",
+            "miejsce_postojowe": "koszt-zakupu-miejsca-postojowego"
+        },
+        "pola_domy": {
+            "kod": "kod",
+            "numer": "numer",
+            "budynek": "budynek",
+            "status": "status",
+            "powierzchnia": "powierzchnia",
+            "cena_pomocnicza": "cena-pomocnicza"
+        },
+        "pola_historia": {
+            "dom": "dom",
+            "cena": "cena",
+            "data": "data"
+        },
+        "proby": 3,
+        "przerwa_s": 5,
+        "timeout_s": 20
+    },
+    "publikacja": {
+        "baza_url": "https://key-house-development.github.io/dane-gov",
+        "plik_xml": "keyhouse.xml",
+        "katalog_csv": "csv/lumina",
+        "prefiks_csv": "ceny-ofertowe-mieszkan-key-house-mszczonow",
+        "dataset_extident_prefiks": "keyhouse_mszczonow_",
+        "dataset_extident_lata": {
+            "2026": "keyhouse_mszczonow_dataset"
+        },
+        "resource_extident_prefiks": "keyhouse_mszczonow_",
+        "dataset_url": "https://www.lumina.keyhouse.pl",
+        "firma_krotko": "Key House Mszczonów Sp. z o.o.",
+        "tag": "Deweloper",
+        "kategoria": "ECON",
+        "maks_zasobow_ostrzezenie": 900,
+        "kontrola_http": false,
+        "adres_kontroli": "",
+        "plik_status": "status-lumina.json"
+    },
+    "xsd": {
+        "url": "https://dane.gov.pl/static/xml/otwarte_dane_latest.xsd",
+        "przestrzen_nazw": "urn:otwarte-dane:harvester:1.13"
+    },
+    "sciezki": {
+        "dane": "../../../stan/lumina",
+        "www": "../../..",
+        "sekrety": "../sekrety.php"
+    },
+    "powiadomienia": {
+        "odbiorca": "robert.fedorowski@keyhouse.pl",
+        "nadawca": "admin@ceny-lumina.keyhouse.pl",
+        "metoda": "plik",
+        "prefiks_tematu": "[LUMINA ceny]",
+        "prefiks_tematu_test": "[LUMINA ceny TEST]"
+    },
+    "backup": {
+        "cel": "katalog",
+        "katalog": "../../../stan/lumina/kopie",
+        "s3": {
+            "endpoint": "",
+            "region": "",
+            "koszyk": "",
+            "prefiks": ""
+        },
+        "format": "auto"
+    }
+}
