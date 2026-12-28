@@ -1,6 +1,6 @@
 {
     "_opis": "Automat cen Lumina Mszczonów: GitHub Actions + GitHub Pages. Sciezki wzgledne od automat/config/lumina: ../../../ = katalog glowny repozytorium.",
-    "wersja_automatu": "1.3.0",
+    "wersja_automatu": "1.4.0",
     "srodowisko": "produkcja",
     "strefa_czasowa": "Europe/Warsaw",
     "podmiot": {
@@ -74,7 +74,8 @@
         }
     },
     "zrodlo": {
-        "typ": "webflow-tekst"
+        "typ": "strona",
+        "url": "https://www.lumina.keyhouse.pl/"
     },
     "webflow": {
         "api": "https://api.webflow.com/v2",

@@ -91,7 +91,7 @@ class ZrodloWebflow implements Zrodlo
     }
 }
 
-/** Wybor zrodla wg konfiguracji: zrodlo.typ = webflow (GROEN, domyslnie) | webflow-tekst (Lumina) | cennik (plik CSV). */
+/** Wybor zrodla wg konfiguracji: zrodlo.typ = webflow (GROEN, domyslnie) | webflow-tekst (Lumina, token) | strona (Lumina, bez tokenu) | cennik (plik CSV). */
 final class Zrodla
 {
     public static function utworz(Konfiguracja $kfg, ?Dziennik $dz = null): Zrodlo
@@ -99,6 +99,7 @@ final class Zrodla
         return match ($kfg->k['zrodlo']['typ'] ?? 'webflow') {
             'webflow' => new ZrodloWebflow($kfg, $dz),
             'webflow-tekst' => new ZrodloWebflowTekst($kfg, $dz),
+            'strona' => new ZrodloStrona($kfg, $dz),
             'cennik' => new ZrodloCennik(Konfiguracja::sciezka($kfg->katalogKonfiguracji, $kfg->k['zrodlo']['plik'])),
             default => throw new BladBlokujacy('Konfiguracja: nieznane zrodlo.typ'),
         };
@@ -213,6 +214,108 @@ final class ZrodloWebflowTekst extends ZrodloWebflow
         }
         ksort($w, SORT_NATURAL);
         return Zrodla::model($w, $statusy);
+    }
+}
+
+/**
+ * Lumina bez tokenu: dane z publicznej strony (atrybuty data-lm-lokal i data-lm-cena w HTML strony glownej).
+ * Strona podaje status i powierzchnie wszystkich lokali, a ceny tylko dostepnych. Dla rezerwacji uzywana jest ostatnia znana cena
+ * z pliku pamieci (stan/ceny-strony.json), uzupelnianego przy kazdym poprawnym odczycie.
+ */
+final class ZrodloStrona implements Zrodlo
+{
+    public function __construct(private Konfiguracja $kfg, private ?Dziennik $dz = null)
+    {
+    }
+
+    public function pobierz(): array
+    {
+        return $this->przeksztalc($this->html());
+    }
+
+    public function plikPamieci(): string
+    {
+        return $this->kfg->dane . '/stan/ceny-strony.json';
+    }
+
+    public function przeksztalc(string $html): array
+    {
+        $d = new \DOMDocument();
+        $bylo = libxml_use_internal_errors(true);
+        $d->loadHTML('<?xml encoding="UTF-8">' . $html);
+        libxml_clear_errors();
+        libxml_use_internal_errors($bylo);
+        $xp = new \DOMXPath($d);
+        $lokale = $ceny = [];
+        foreach ($xp->query('//*[@data-lm-lokal]') as $e) {
+            $nr = trim($e->getAttribute('data-lm-lokal'));
+            if ($nr === '' || isset($lokale[$nr])) {
+                throw new BladBlokujacy("Strona: pusty albo powtorzony numer lokalu \"$nr\"");
+            }
+            $lokale[$nr] = ['status' => trim($e->getAttribute('data-status')), 'pow' => $e->getAttribute('data-m2')];
+        }
+        foreach ($xp->query('//*[@data-lm-cena]') as $e) {
+            $nr = trim($e->getAttribute('data-lm-cena'));
+            if (!isset($lokale[$nr]) || isset($ceny[$nr])) {
+                throw new BladBlokujacy("Strona: cena nieznanego albo powtorzonego lokalu \"$nr\"");
+            }
+            $ceny[$nr] = ['cena' => $e->getAttribute('data-cena'), 'hist' => $e->getAttribute('data-historia'), 'mp' => $e->getAttribute('data-mp')];
+        }
+        if ($lokale === []) {
+            throw new BladBlokujacy('Strona: nie znaleziono lokali (zmieniony uklad strony?)');
+        }
+        $pamiec = Pomocnicze::czytajJson($this->plikPamieci());
+        $statusy = $this->kfg->k['oferta']['statusy'];
+        $p = $this->kfg->k['webflow']['pola_lokale'];
+        $items = [];
+        foreach ($lokale as $nr => $l) {
+            $nr = (string) $nr;
+            $c = $ceny[$nr] ?? null;
+            if (($statusy[$l['status']] ?? '') === 'raportuj' && $c === null) {
+                if ($l['status'] !== 'Rezerwacja') {
+                    throw new BladBlokujacy("Lokal $nr ({$l['status']}): brak ceny na stronie");
+                }
+                $c = $pamiec[$nr] ?? throw new BladBlokujacy("Lokal $nr (Rezerwacja): strona nie podaje ceny i nie ma ostatniej znanej ceny");
+                $this->dz?->info("Lokal $nr (Rezerwacja): ostatnia znana cena {$c['cena']}");
+            }
+            $items[] = ['id' => "s-$nr", 'fieldData' => [
+                $p['numer'] => $nr, $p['status'] => $l['status'], $p['powierzchnia'] => $l['pow'],
+                $p['cena'] => $c['cena'] ?? null, $p['historia'] => $c['hist'] ?? '', $p['miejsce_postojowe'] => $c['mp'] ?? null,
+            ]];
+        }
+        $nazwy = array_unique(array_merge(array_keys($statusy), array_column($lokale, 'status')));
+        $pola = array_map(fn($s) => $s === $p['status'] ? ['slug' => $s, 'validations' => ['options' => array_map(fn($n) => ['id' => $n, 'name' => $n], array_values($nazwy))]] : ['slug' => $s], array_values($p));
+        $w = (new ZrodloWebflowTekst($this->kfg, $this->dz))->przeksztalc(['fields' => $pola], ['items' => $items, 'pagination' => ['total' => count($items)]]);
+        $nowa = array_replace($pamiec, $ceny);
+        ksort($nowa, SORT_NATURAL);
+        if ($nowa !== $pamiec) {
+            Pomocnicze::zapiszAtomowo($this->plikPamieci(), Pomocnicze::json($nowa));
+        }
+        return $w;
+    }
+
+    private function html(): string
+    {
+        $z = $this->kfg->k['zrodlo'];
+        $w = $this->kfg->k['webflow'];
+        $proby = max(1, (int) $w['proby']);
+        $blad = '';
+        for ($i = 1; $i <= $proby; $i++) {
+            $ch = curl_init($z['url']);
+            curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => true, CURLOPT_MAXREDIRS => 3, CURLOPT_TIMEOUT => (int) $w['timeout_s'], CURLOPT_SSL_VERIFYPEER => true, CURLOPT_ENCODING => '', CURLOPT_USERAGENT => 'KeyHouse-automat-cen/1.4', CURLOPT_HTTPHEADER => ['Cache-Control: no-cache']]);
+            Pomocnicze::tls($ch);
+            $t = curl_exec($ch);
+            $kod = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+            $blad = $t === false ? 'blad polaczenia: ' . curl_error($ch) : "HTTP $kod";
+            curl_close($ch);
+            if (is_string($t) && $kod === 200) {
+                return $t;
+            }
+            if ($i < $proby) {
+                sleep((int) $w['przerwa_s']);
+            }
+        }
+        throw new BladBlokujacy("Strona niedostepna po $proby probach: $blad");
     }
 }
 

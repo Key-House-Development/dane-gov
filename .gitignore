@@ -6,3 +6,4 @@ stan/*/poczta-testowa/
 stan/*/stan/*
 !stan/*/stan/rejestr.json
 !stan/*/stan/ostatnia-publikacja.json
+!stan/*/stan/ceny-strony.json

@@ -22,11 +22,7 @@ jobs:
       - name: Lumina
         id: lumina
         continue-on-error: true
-        env:
-          WEBFLOW_TOKEN_LUMINA: ${{ secrets.WEBFLOW_TOKEN_LUMINA }}
-        run: |
-          if [ -z "$WEBFLOW_TOKEN_LUMINA" ]; then echo "::warning::Lumina pominieta: brak tokenu WEBFLOW_TOKEN_LUMINA"; exit 0; fi
-          php automat/bin/run.php --publikuj --tylko-jesli-brak --config=automat/config/lumina/konfiguracja.json
+        run: php automat/bin/run.php --publikuj --tylko-jesli-brak --config=automat/config/lumina/konfiguracja.json
       - name: Zapis raportow
         run: |
           git config user.name "Automat cen"

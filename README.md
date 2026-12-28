@@ -4,7 +4,8 @@ Raporty powstają same, codziennie po północy (z ponowieniami o 2:17, 5:17, 11
 
 ## Zmiana ceny
 
-- **Lumina:** w Webflow zmień cenę lokalu, dopisz ją z datą na końcu historii cen i opublikuj stronę.
+- **Lumina:** w Webflow zmień cenę lokalu, dopisz ją z datą na końcu historii cen i opublikuj stronę. Automat czyta ceny ze strony www.lumina.keyhouse.pl.
+- **Lumina, lokal zarezerwowany:** strona nie pokazuje jego ceny, więc raport podaje ostatnią znaną. Gdy cena rezerwacji się zmieni, popraw ją w `stan/lumina/stan/ceny-strony.json`.
 - **Wólka Załęska:** otwórz `cennik-wolka-zaleska.csv`, kliknij ołówek i dopisz nowy wiersz na końcu, np. `15A;Dostępny;124,32;899000;05.01.2027`. Starych wierszy nie kasuj. Sprzedaż: `15A;Sprzedany;124,32;;`. Na koniec Commit changes.
 
 Raport danego dnia się nie zmienia. Cena zmieniona w ciągu dnia trafi do raportu następnego dnia.
