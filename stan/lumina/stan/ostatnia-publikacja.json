@@ -1,7 +1,7 @@
 {
-    "data": "2026-12-29",
-    "md5_xml": "ee7a5b7c3344f83150fa553e59079b87",
-    "zasobow": 3,
+    "data": "2026-12-30",
+    "md5_xml": "7cd0db434d943d7f0c5ef858d5e1248f",
+    "zasobow": 4,
     "domy": {
         "1A": {
             "status": "Dostępny",
@@ -89,9 +89,9 @@
             "cena_od": "2026-11-20"
         },
         "9B": {
-            "status": "Rezerwacja",
-            "cena": 445000,
-            "cena_od": "2026-11-20"
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
         },
         "10A": {
             "status": "Dostępny",
@@ -139,9 +139,9 @@
             "cena_od": "2026-11-20"
         },
         "14B": {
-            "status": "Rezerwacja",
-            "cena": 455000,
-            "cena_od": "2026-11-20"
+            "status": "Sprzedany",
+            "cena": null,
+            "cena_od": null
         }
     }
 }
