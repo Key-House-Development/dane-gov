@@ -135,4 +135,51 @@
       <tag lang="pl">Deweloper</tag>
     </tags>
   </dataset>
+  <dataset status="published">
+    <extIdent>keyhouse_wolka_zaleska_2027</extIdent>
+    <title>
+      <polish>Ceny ofertowe mieszkań dewelopera Key House Wólka Załęska Sp. z o.o. w 2027 r.</polish>
+      <english>Offer prices of apartments of developer Key House Wólka Załęska Sp. z o.o. in 2027.</english>
+    </title>
+    <description>
+      <polish>Zbiór danych zawiera informacje o cenach ofertowych mieszkań dewelopera Key House Wólka Załęska Sp. z o.o. udostępniane zgodnie z art. 19b ust. 1 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym.</polish>
+      <english>The dataset contains information on offer prices of apartments of the developer Key House Wólka Załęska Sp. z o.o. made available in accordance with art. 19b ust. 1 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym.</english>
+    </description>
+    <url>https://www.keyhouse.pl/aktualne-inwestycje/ku-sloncu</url>
+    <updateFrequency>daily</updateFrequency>
+    <hasDynamicData>false</hasDynamicData>
+    <hasHighValueData>true</hasHighValueData>
+    <hasHighValueDataFromEuropeanCommissionList>false</hasHighValueDataFromEuropeanCommissionList>
+    <hasResearchData>false</hasResearchData>
+    <categories>
+      <category>ECON</category>
+    </categories>
+    <resources>
+      <resource status="published">
+        <extIdent>keyhouse_wolka_zaleska_20270101</extIdent>
+        <url>https://key-house-development.github.io/dane-gov/csv/wolka-zaleska/ceny-ofertowe-mieszkan-key-house-wolka-zaleska-2027-01-01.csv</url>
+        <title>
+          <polish>Ceny ofertowe mieszkań dewelopera Key House Wólka Załęska Sp. z o.o. 2027-01-01</polish>
+          <english>Offer prices for developer's apartments Key House Wólka Załęska Sp. z o.o. 2027-01-01</english>
+        </title>
+        <description>
+          <polish>Dane dotyczące cen ofertowych mieszkań dewelopera Key House Wólka Załęska Sp. z o.o. (Ku Słońcu, Wólka Załęska) udostępnione 2027-01-01 zgodnie z art. 19b ust. 1 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym.</polish>
+          <english>Data on offer prices of apartments of the developer Key House Wólka Załęska Sp. z o.o. made available 2027-01-01 in accordance with art. 19b ust. 1 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym.</english>
+        </description>
+        <availability>local</availability>
+        <dataDate>2027-01-01</dataDate>
+        <specialSigns>
+          <specialSign>X</specialSign>
+        </specialSigns>
+        <hasDynamicData>false</hasDynamicData>
+        <hasHighValueData>true</hasHighValueData>
+        <hasHighValueDataFromEuropeanCommissionList>false</hasHighValueDataFromEuropeanCommissionList>
+        <hasResearchData>false</hasResearchData>
+        <containsProtectedData>false</containsProtectedData>
+      </resource>
+    </resources>
+    <tags>
+      <tag lang="pl">Deweloper</tag>
+    </tags>
+  </dataset>
 </ns2:datasets>

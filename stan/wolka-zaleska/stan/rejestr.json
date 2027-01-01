@@ -49,5 +49,15 @@
         "sha256_csv": "1900870fb2fbc1b8fae14d8f25eecb1496b03e1417b0e77a38288dbcce9c3d98",
         "domow": 2,
         "opublikowano": "2026-12-31T00:46:10+01:00"
+    },
+    {
+        "data": "2027-01-01",
+        "extIdent": "keyhouse_wolka_zaleska_20270101",
+        "url": "https://key-house-development.github.io/dane-gov/csv/wolka-zaleska/ceny-ofertowe-mieszkan-key-house-wolka-zaleska-2027-01-01.csv",
+        "plik": "ceny-ofertowe-mieszkan-key-house-wolka-zaleska-2027-01-01.csv",
+        "md5_csv": "8ea8fa1d2727ef22fb02833f3d993d25",
+        "sha256_csv": "1900870fb2fbc1b8fae14d8f25eecb1496b03e1417b0e77a38288dbcce9c3d98",
+        "domow": 2,
+        "opublikowano": "2027-01-01T04:49:27+01:00"
     }
 ]
