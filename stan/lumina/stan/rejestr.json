@@ -59,5 +59,15 @@
         "sha256_csv": "a1d2d19dfa11a60adedbdff5ea2a2ed7cf3518ccc0cd48747a25da289a40179d",
         "domow": 28,
         "opublikowano": "2027-01-01T04:49:57+01:00"
+    },
+    {
+        "data": "2027-01-02",
+        "extIdent": "keyhouse_mszczonow_20270102",
+        "url": "https://key-house-development.github.io/dane-gov/csv/lumina/ceny-ofertowe-mieszkan-key-house-mszczonow-2027-01-02.csv",
+        "plik": "ceny-ofertowe-mieszkan-key-house-mszczonow-2027-01-02.csv",
+        "md5_csv": "eeac26f959ed4acbf0d3159721fbe6fb",
+        "sha256_csv": "a1d2d19dfa11a60adedbdff5ea2a2ed7cf3518ccc0cd48747a25da289a40179d",
+        "domow": 28,
+        "opublikowano": "2027-01-02T04:30:23+01:00"
     }
 ]
